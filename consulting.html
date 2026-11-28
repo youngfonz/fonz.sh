@@ -56,10 +56,10 @@
     :focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; border-radius: 4px; }
     h1, h2, h3, .sans { font-family: var(--sans); letter-spacing: -0.02em; }
     .wrap { width: var(--wrap); margin-inline: auto; }
-    em.accent { font-style: normal; color: var(--olive); }
+    em.accent { font-style: normal; color: var(--ink); }
 
-    .btn { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--olive); color: #fff; font-family: var(--sans); font-weight: 600; font-size: 0.95rem; padding: 0.8rem 1.4rem; border-radius: 999px; transition: background 0.2s, transform 0.2s; }
-    .btn:hover { background: var(--olive-dark); transform: translateY(-1px); }
+    .btn { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--ink); color: #fff; font-family: var(--sans); font-weight: 600; font-size: 0.95rem; padding: 0.8rem 1.4rem; border-radius: 999px; transition: background 0.2s, transform 0.2s; }
+    .btn:hover { background: #000; transform: translateY(-1px); }
     .btn svg { width: 14px; height: 14px; }
     .btn--ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: 0.45rem 1rem; font-size: 0.85rem; }
     .btn--ghost:hover { background: var(--ink); color: #fff; }
@@ -72,7 +72,7 @@
     .hero { padding: clamp(5rem, 12vw, 9rem) 0 clamp(5rem, 10vw, 8rem); }
     .hero .hero__meta { display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: 0.85rem; font-weight: 500; color: var(--ink); margin: 0 0 1.75rem; max-width: none; }
     .hero__meta span { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 0.35rem 0.85rem; }
-    .hero__meta span:first-child { background: var(--olive); border-color: var(--olive); color: #fff; }
+    .hero__meta span:first-child { background: var(--ink); border-color: var(--ink); color: #fff; }
     .hero__grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
     .callcard { background: #ECEBE3; border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.75rem, 3vw, 2.5rem); }
     .callcard h2 { font-size: clamp(1.5rem, 2.2vw, 1.9rem); font-weight: 600; line-height: 1.15; margin-bottom: 1.4rem; max-width: 14ch; }
@@ -97,7 +97,7 @@
     .card { background: var(--card); border-radius: 14px; padding: 1.75rem; box-shadow: 0 1px 2px rgba(28,28,26,0.04), 0 8px 24px rgba(28,28,26,0.05); }
     .card h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.6rem; }
     .card p { color: var(--ink-2); font-size: 1rem; }
-    .card__tag { display: inline-block; font-family: var(--sans); font-size: 0.75rem; font-weight: 600; color: var(--olive); background: color-mix(in srgb, var(--olive) 12%, white); padding: 0.25rem 0.6rem; border-radius: 999px; margin-bottom: 1rem; }
+    .card__tag { display: inline-block; font-family: var(--sans); font-size: 0.75rem; font-weight: 600; color: var(--ink); background: color-mix(in srgb, var(--olive) 12%, white); padding: 0.25rem 0.6rem; border-radius: 999px; margin-bottom: 1rem; }
     .logos { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem clamp(2rem, 5vw, 3.75rem); margin: 0 0 2.75rem; list-style: none; }
     .logos img { display: block; height: 28px; width: auto; filter: grayscale(1) contrast(1.1); opacity: 0.62; transition: opacity 0.2s; }
     .logos img:hover { opacity: 0.9; }
@@ -116,7 +116,7 @@
     .fine { font-family: var(--sans); font-size: 0.82rem; color: var(--ink-2); }
 
     .night h2 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); font-weight: 600; line-height: 1.04; margin-bottom: 1.4rem; color: #fff; }
-    .night em.accent { color: #A9BC86; }
+    .night em.accent { color: #FFFFFF; }
     .night p.lede { color: #C9C6BC; max-width: 30em; margin-bottom: 2rem; }
     .term { background: #0E0E0D; border: 1px solid #2E2D29; border-radius: 12px; overflow: hidden; font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 0.82rem; line-height: 1.7; box-shadow: 0 20px 60px rgba(0,0,0,0.45); }
     .term__bar { display: flex; gap: 6px; padding: 0.7rem 0.9rem; border-bottom: 1px solid #2E2D29; }
@@ -145,7 +145,7 @@
     details:last-child { border-bottom: 1px solid var(--line); }
     summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 1rem; padding: 1.1rem 0; font-family: var(--sans); font-weight: 500; font-size: 1rem; }
     summary::-webkit-details-marker { display: none; }
-    summary::after { content: "+"; color: var(--olive); font-size: 1.3rem; line-height: 1; transition: transform 0.2s; }
+    summary::after { content: "+"; color: var(--ink); font-size: 1.3rem; line-height: 1; transition: transform 0.2s; }
     details[open] summary::after { transform: rotate(45deg); }
     details p { padding: 0 0 1.2rem; color: var(--ink-2); max-width: 38em; }
     details a { text-decoration: underline; text-underline-offset: 3px; }
@@ -225,7 +225,7 @@
       <div class="wrap split">
         <svg class="loop" viewBox="0 0 400 360" role="img" aria-label="Engagement loop: discover, build, test, measure, around your workflow">
           <circle cx="200" cy="180" r="110" fill="none" stroke="#1C1C1A" stroke-width="1.5" stroke-dasharray="5 7"/>
-          <text x="200" y="186" text-anchor="middle" font-size="19" font-weight="600" fill="#6B7F4A">your workflow</text>
+          <text x="200" y="186" text-anchor="middle" font-size="19" font-weight="600" fill="#1C1C1A">your workflow</text>
           <circle cx="200" cy="70" r="11" fill="#6B7F4A"/>
           <circle cx="310" cy="180" r="11" fill="#F7F5EF" stroke="#6B7F4A" stroke-width="3"/>
           <circle cx="200" cy="290" r="11" fill="#6B7F4A"/>
