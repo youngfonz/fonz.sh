@@ -38,6 +38,10 @@
   ],
   "rewrites": [
     {
+      "source": "/consulting",
+      "destination": "/consulting.html"
+    },
+    {
       "source": "/fde",
       "destination": "/fde.html"
     },
