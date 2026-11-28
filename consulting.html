@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Consulting and Team Workshops | Fonz Morris</title>
+  <meta name="description" content="Fonz Morris builds working AI into the systems your team already uses, and runs hands-on workshops that get teams using it well. Book a 30-minute call.">
+  <meta name="author" content="Fonz Morris">
+  <meta name="theme-color" content="#2A52FF">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://www.fonz.sh/consulting">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fonz.sh">
+  <meta property="og:title" content="AI consulting and team workshops with Fonz Morris">
+  <meta property="og:description" content="Working AI in the systems you already use, and workshops that get your team using it. Book a 30-minute call.">
+  <meta property="og:url" content="https://www.fonz.sh/consulting">
+  <meta property="og:image" content="https://www.fonz.sh/api/og">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI consulting and team workshops with Fonz Morris">
+  <meta name="twitter:description" content="Working AI in the systems you already use, and workshops that get your team using it.">
+  <meta name="twitter:image" content="https://www.fonz.sh/api/og">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%232A52FF'/></svg>">
+  <link rel="preload" href="fonts/new-york-xl-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/sf-pro-text-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://www.fonz.sh/consulting#service",
+        "name": "Fonz Morris AI Consulting",
+        "url": "https://www.fonz.sh/consulting",
+        "email": "hello@fonz.sh",
+        "founder": { "@type": "Person", "@id": "https://www.fonz.sh/#person", "name": "Fonz Morris" },
+        "areaServed": "Worldwide",
+        "serviceType": ["AI consulting", "AI deployment", "AI training workshops"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Do we need to replace our software?", "acceptedAnswer": { "@type": "Answer", "text": "No. I build on top of the CRM, spreadsheets, inbox and tools you already pay for." } },
+          { "@type": "Question", "name": "How long does a consulting engagement take?", "acceptedAnswer": { "@type": "Answer", "text": "About two weeks of discovery, then six to ten weeks to a first working deployment in your environment." } },
+          { "@type": "Question", "name": "What does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "Consulting is scoped after discovery, because the price depends on the workflow. Workshops are a fixed fee by format and group size. You get a written quote after the first call." } },
+          { "@type": "Question", "name": "Does my team need to be technical for a workshop?", "acceptedAnswer": { "@type": "Answer", "text": "No. Workshops are built around your team's real work, and each person leaves with something they made themselves." } }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    .lp-hero { padding: clamp(2.5rem, 8vw, 7rem) var(--gutter) clamp(2rem, 5vw, 4rem); border-bottom: var(--rule); }
+    .lp-hero__title { font-size: clamp(2.8rem, 8vw, 7rem); font-weight: 700; letter-spacing: -0.025em; line-height: 0.92; max-width: 11ch; margin-bottom: 1.75rem; }
+    .lp-hero__title em { font-style: normal; color: var(--blue); }
+    .lp-hero__lede { font-size: clamp(1.15rem, 1.8vw, 1.55rem); line-height: 1.4; max-width: 34em; margin-bottom: 2rem; }
+    .lp-cta { display: inline-flex; align-items: center; gap: 0.6em; background: var(--blue); color: var(--white); font-weight: 600; font-size: 1.05rem; padding: 0.95em 1.4em; transition: background 0.2s; }
+    .lp-cta:hover { background: var(--black); }
+    .lp-cta:focus-visible { outline: 2px solid var(--black); outline-offset: 3px; }
+    .lp-hero__note { display: block; margin-top: 1rem; font-size: 0.9rem; color: #444; }
+    ::selection { background: var(--blue); color: var(--white); }
+
+    .lp-offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-bottom: var(--rule); }
+    .lp-offer { padding: clamp(1.75rem, 4vw, 3.5rem) var(--gutter); display: grid; align-content: start; gap: 1rem; }
+    .lp-offer + .lp-offer { border-left: var(--rule); }
+    .lp-offer h2 { font-size: clamp(2.2rem, 4.4vw, 4rem); font-weight: 700; letter-spacing: -0.025em; line-height: 0.95; color: var(--blue); }
+    .lp-offer__pitch { font-family: var(--display); font-weight: 500; font-size: clamp(1.3rem, 2vw, 1.75rem) !important; line-height: 1.2 !important; letter-spacing: -0.015em; }
+    .lp-offer p { font-size: 1.05rem; line-height: 1.55; max-width: 32em; }
+    .lp-offer ul { display: grid; gap: 0.55rem; border-top: var(--rule); padding-top: 1rem; max-width: 32em; }
+    .lp-offer li { padding-left: 1.4rem; position: relative; line-height: 1.45; }
+    .lp-offer li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 0.7rem; height: 2px; background: var(--blue); }
+
+    .lp-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: var(--rule); }
+    .lp-steps li { padding: 1.25rem 1.25rem 1.5rem 0; display: grid; gap: 0.5rem; }
+    .lp-steps li + li { border-left: var(--rule); padding-left: 1.25rem; }
+    .lp-steps strong { font-family: var(--display); font-weight: 600; font-size: 1.4rem; letter-spacing: -0.015em; }
+    .lp-steps span { line-height: 1.5; }
+
+    @media (max-width: 760px) {
+      .lp-offers, .lp-steps { grid-template-columns: 1fr; }
+      .lp-offer + .lp-offer { border-left: 0; border-top: var(--rule); }
+      .lp-steps li, .lp-steps li + li { border-left: 0; padding-left: 0; }
+      .lp-steps li + li { border-top: var(--rule); }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <a class="masthead__cell masthead__cell--name" href="/">Fonz Morris</a>
+    <div class="masthead__cell masthead__cell--role">AI consulting</div>
+    <nav class="masthead__cell masthead__cell--index" aria-label="Sections">
+      <a href="#offers">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#book">Book a call</a>
+    </nav>
+    <a class="masthead__cell masthead__cell--mail" href="mailto:hello@fonz.sh">hello@fonz.sh</a>
+  </header>
+
+  <main id="main">
+
+    <section class="lp-hero">
+      <h1 class="lp-hero__title">AI that does <em>real work</em> for your team</h1>
+      <p class="lp-hero__lede">Most AI projects die after the demo. I sit with the people who do the work, build AI into the tools they already use, and check whether it actually saved them time. If your team needs to learn it first, I run the workshop too.</p>
+      <a class="lp-cta" href="https://cal.com/fonzmorris" target="_blank" rel="noopener">Book a 30-minute call <span aria-hidden="true">↗</span></a>
+      <span class="lp-hero__note">Free. You’ll know by the end of the call whether I can help.</span>
+    </section>
+
+    <section class="lp-offers" id="offers" aria-label="Services">
+      <article class="lp-offer">
+        <h2>Consulting</h2>
+        <p class="lp-offer__pitch">Put AI into one workflow that matters.</p>
+        <p>We pick one process that eats hours every week, like intake, follow-up, reporting or support. I build the automation on top of your existing systems and prove it works on your own cases before anyone relies on it.</p>
+        <ul>
+          <li>Two weeks of discovery with the people who do the work</li>
+          <li>A working deployment in six to ten weeks</li>
+          <li>Tested against your real cases, with a before-and-after number</li>
+          <li>Handoff docs so your team can run it without me</li>
+        </ul>
+      </article>
+      <article class="lp-offer">
+        <h2>Workshops</h2>
+        <p class="lp-offer__pitch">Get your team actually using AI.</p>
+        <p>Hands-on sessions built around the tasks your team does every week. Everyone works on their own material and leaves with something they built and will use on Monday.</p>
+        <ul>
+          <li>Half-day or full-day, remote or on-site</li>
+          <li>For non-technical teams, leaders, or builders</li>
+          <li>Exercises drawn from your own documents and tools</li>
+          <li>A short follow-up session two weeks later</li>
+        </ul>
+      </article>
+    </section>
+
+    <div class="article">
+
+      <section class="article__section" id="how">
+        <h2>How it works</h2>
+        <ol class="lp-steps">
+          <li><strong>Talk</strong><span>A 30-minute call. Tell me the process, who does it, and how often. I’ll tell you honestly whether AI fits.</span></li>
+          <li><strong>Scope</strong><span>You get a written plan and a fixed quote: what we’ll build or teach, how long it takes, and how we’ll measure it.</span></li>
+          <li><strong>Ship</strong><span>We build or train with your real work, check the results against the number we agreed on, and hand it over.</span></li>
+        </ol>
+      </section>
+
+      <section class="article__section">
+        <h2>Why work with me</h2>
+        <p class="article__big">My whole career has been the messy handoff between software and the people stuck using it. AI makes that handoff harder, which is why I like working on it.</p>
+        <p>I lead product and design, and I build with Claude Code and agent tools every day. I also host <a href="https://www.youtube.com/@ForwardDeploy" target="_blank" rel="noopener">Forward Deploy</a>, a show about getting AI out of the demo and into real work. Want the long version? Read <a href="/hire-a-forward-deployed-engineer">how to hire a Forward Deployed Engineer</a>.</p>
+      </section>
+
+      <section class="article__section" id="faq">
+        <h2>Questions people ask before the call</h2>
+        <dl class="faq">
+          <div><dt>Do we need to replace our software?</dt><dd>No. I build on top of the CRM, spreadsheets, inbox and tools you already pay for.</dd></div>
+          <div><dt>How long does consulting take?</dt><dd>About two weeks of discovery, then six to ten weeks to a first working deployment in your environment.</dd></div>
+          <div><dt>What does it cost?</dt><dd>Consulting is scoped after discovery, because the price depends on the workflow. Workshops are a fixed fee by format and group size. You get a written quote after the first call.</dd></div>
+          <div><dt>Does my team need to be technical for a workshop?</dt><dd>No. Workshops are built around your team’s real work, and each person leaves with something they made themselves.</dd></div>
+          <div><dt>What should I bring to the call?</dt><dd>One process you’d like to fix, a rough idea of how often it happens, and who does it today. That’s enough.</dd></div>
+        </dl>
+      </section>
+
+    </div>
+
+  </main>
+
+  <section class="contact" id="book" aria-labelledby="book-title">
+    <p class="contact__lead">Got a process that eats your team’s week, or a team that needs to get good at AI? Pick a time and we’ll work out the first step together.</p>
+    <h2 class="contact__title" id="book-title">Book a<br>30-minute call</h2>
+    <a class="contact__mail" href="https://cal.com/fonzmorris" target="_blank" rel="noopener">cal.com/fonzmorris</a>
+  </section>
+
+  <footer class="colophon">
+    <span>© 2026 Fonz Morris</span>
+    <span class="colophon__links">
+      <a href="/">Home</a>
+      <a href="mailto:hello@fonz.sh">hello@fonz.sh</a>
+      <a href="https://www.youtube.com/@ForwardDeploy" target="_blank" rel="noopener me">YouTube</a>
+      <a href="https://www.linkedin.com/in/fonzmorris" target="_blank" rel="noopener me">LinkedIn</a>
+    </span>
+    <span>fonz.sh</span>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
