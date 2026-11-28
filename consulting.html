@@ -70,8 +70,9 @@
     .logo svg { width: 26px; height: 26px; border-radius: 5px; }
 
     .hero { padding: clamp(5rem, 12vw, 9rem) 0 clamp(5rem, 10vw, 8rem); }
-    .hero__meta { font-family: var(--sans); font-size: 0.85rem; color: var(--ink-2); margin-bottom: 1.5rem; }
-    .hero__meta span + span::before { content: "·"; margin: 0 0.5rem; }
+    .hero .hero__meta { display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: 0.85rem; font-weight: 500; color: var(--ink); margin: 0 0 1.75rem; max-width: none; }
+    .hero__meta span { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 0.35rem 0.85rem; }
+    .hero__meta span:first-child { background: var(--olive); border-color: var(--olive); color: #fff; }
     .hero__grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
     .callcard { background: #ECEBE3; border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.75rem, 3vw, 2.5rem); }
     .callcard h2 { font-size: clamp(1.5rem, 2.2vw, 1.9rem); font-weight: 600; line-height: 1.15; margin-bottom: 1.4rem; max-width: 14ch; }
@@ -80,7 +81,11 @@
     .callcard .btn--ghost { padding: 0.85rem 1.6rem; font-size: 0.95rem; }
     .callcard .btn--ghost:hover { background: var(--ink); color: var(--cream); }
     .hero h1 { font-size: clamp(2.6rem, 5.4vw, 4.6rem); font-weight: 600; line-height: 1.02; max-width: 13ch; margin-bottom: 1.75rem; }
-    .hero p { font-size: clamp(1.1rem, 1.6vw, 1.3rem); color: var(--ink-2); max-width: 36em; margin-bottom: 2.25rem; }
+    .hero .lede { font-size: clamp(1.1rem, 1.5vw, 1.25rem); line-height: 1.6; color: var(--ink-2); max-width: 32em; margin-bottom: 2rem; }
+    .hero .lede strong { color: var(--ink); font-weight: 600; }
+    .hero .cred { display: flex; align-items: center; gap: 0.85rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: 0.95rem; color: var(--ink-2); max-width: 32em; }
+    .hero .cred img { height: 18px; width: auto; filter: grayscale(1); opacity: 0.7; flex: none; }
+    .hero .cred b { color: var(--ink); font-weight: 600; }
     .hero small { display: block; margin-top: 1rem; font-family: var(--sans); font-size: 0.85rem; color: var(--ink-2); }
 
     section { padding: clamp(4.5rem, 9vw, 7rem) 0; }
@@ -184,7 +189,8 @@
         <div>
           <p class="hero__meta"><span>AI consulting</span><span>Team workshops</span><span>Remote or on-site</span></p>
           <h1>Put AI to work in <em class="accent">your business</em></h1>
-          <p>Most AI projects die after the demo. I sit with the people who do the work, build AI into the tools they already use, and check whether it actually saved them time. If your team needs to learn it first, I run the workshop too.</p>
+          <p class="lede"><strong>Most AI projects die after the demo.</strong> I sit with the people who do the work, build AI into the tools they already use, and check whether it actually saved them time. If your team needs to learn it first, I run the workshop too.</p>
+          <p class="cred"><img src="img/logos/netflix.svg" alt="Netflix"><span>Previously <b>Lead Product Designer, Global Conversion</b> at Netflix, shipping to 190 countries.</span></p>
         </div>
         <aside class="callcard" aria-labelledby="call-title">
           <h2 id="call-title">A 30-minute call with Fonz</h2>
