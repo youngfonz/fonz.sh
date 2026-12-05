@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /ad-engine
 Disallow: /api/
+Disallow: /thinklab
 
 Sitemap: https://www.fonz.sh/sitemap.xml
