@@ -38,6 +38,14 @@
   ],
   "rewrites": [
     {
+      "source": "/ai",
+      "destination": "/ai.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
       "source": "/consulting",
       "destination": "/consulting.html"
     },
